@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Artesanal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<script>
+document.addEventListener("mousemove", (e) => {
+    const particula = document.createElement("div");
+    particula.className = "particula";
+
+    particula.style.left = e.clientX + "px";
+    particula.style.top = e.clientY + "px";
+
+    document.body.appendChild(particula);
+
+    setTimeout(() => {
+        particula.remove();
+    }, 1000);
+});
+</script>
+<body>
+
+    <!-- ================= Header ================= -->
+<div class="header-bg">
+    <div class="cielo-estrellas">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span>
+    </div>
+
+    <header>
+        <h1>Tienda Artesanal</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+</div>
+
+    <!-- ================= Hero ================= -->
+    <section id="inicio" class="hero">
+        <h2>Artesanías</h2>
+        <p>Piezas</p>
+        <button>Explorar colección</button>
+    </section>
+
+    <!-- ================= Productos ================= -->
+    <section id="productos" class="productos">
+        <h2>Colección Destacada</h2>
+
+        <div class="grid">
+            <div class="card">
+                <img src="img/artesania1.jpg" alt="Figura mitológica">
+                <h3>Pieza 1</h3>
+                <p>$250 MXN</p>
+                <button>Ver detalle</button>
+            </div>
+
+            <div class="card">
+                <img src="img/artesania2.jpg" alt="Figura medieval">
+                <h3>Pieza 2</h3>
+                <p>$300 MXN</p>
+                <button>Ver detalle</button>
+            </div>
+
+            <div class="card">
+                <img src="img/artesania3.jpg" alt="Reliquia antigua">
+                <h3>Pieza 3</h3>
+                <p>$420 MXN</p>
+                <button>Ver detalle</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= Sobre Nosotros ================= -->
+    <section id="sobre-nosotros" class="productos">
+        <h2>Nuestro Taller</h2>
+        <p>
+            Somos artesanos dedicados a la creación de piezas únicas inspiradas en
+            mitología, fantasía histórica y tradiciones antiguas.  
+            Cada obra es elaborada a mano, con materiales seleccionados y procesos
+            que respetan el espíritu artesanal.
+        </p>
+    </section>
+
+    <!-- ================= Contacto ================= -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <textarea placeholder="Escribe tu mensaje..." required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <!-- ================= Footer ================= -->
+    <footer>
+        <p>&copy; 2026 Tienda Artesanal · Hecho a mano</p>
+    </footer>
+
+</body>
+</html>
